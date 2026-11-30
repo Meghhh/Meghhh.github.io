@@ -26,13 +26,12 @@ I build interpretable, uncertainty-aware machine-learning models on satellite da
 - Terrain controlled the *amplitude* of the seasonal cycle but not its *timing*: amplitude fell from valleys to steep slopes in all eight sensor–index comparisons, while start of season varied by under three days.
 - A rise in dry-season baseline greenness (0.06–0.11 NDVI) reproduced by all three sensors and uncorrelated with monsoon rainfall; Landsat-8 vs Sentinel-2 start-of-season agreement ρ = 0.98.
 
-*Preprint: coming soon.*
 
 ---
 
 ### [P2] When Reproducible Is Not Reliable: An Operating-Envelope Audit of MODIS NIRv Across Indian Forests {#p2}
 
-**M. Negi**, K. C. Thumaty · *IEEE InGARSS 2026* · accepted
+**M. Negi**, K. C. Thumaty · *IEEE InGARSS 2026* · accepted (camera-ready submitted); to appear in IEEE Xplore
 
 **Abstract.** Near-infrared reflectance of vegetation (NIRv) is widely used as a proxy for canopy structure and productivity, and a signal that repeats from year to year is often read as a signal that can be trusted. This work asks what such a truth-free reproducibility score actually measures, using MODIS MCD43A4 NIRv over Indian forests (500 m, 8-day, 2003–2023, with 3600 pixels balanced across three biomes and two canopy-cover levels, replicated on three independent samples). Reproducibility is taken as year-to-year repeatability and measured in the two standard ways: level stability (intraclass correlation, ICC) and cycle repetition (each pixel's own-climatology R²). Annual-level repeatability is high and lowest in dry deciduous forest (ICC 0.74 versus 0.91 in evergreen and montane forest), stable across samples, record lengths and quality masks. The two definitions disagree about canopy cover: dense canopy is more reproducible by level stability but less reproducible by cycle repetition, in every sample and within the same location. The disagreement follows from the signal-to-noise ratio, with cycle repetition tracking each pixel's seasonal signal-to-noise ratio almost exactly (r = 0.97), and dense canopy has the lower ratio in every biome. Interannual variation shared across pixels exceeds a noise null that preserves each pixel's own variability (6.8%, 1.6% and 3.2% of variance in deciduous, evergreen and montane forest, against at most 2.4%, 0.6% and 0.4% in 20 null draws), and is largest in dry deciduous forest. A reproducibility score for NIRv is therefore a property of signal-to-noise and of its definition, and should be reported with both.
 
@@ -41,7 +40,6 @@ I build interpretable, uncertainty-aware machine-learning models on satellite da
 - Two standard reproducibility scores, level stability (ICC) and cycle repetition (own-climatology R²), disagree about canopy cover, explained by seasonal signal-to-noise (r = 0.97).
 - Shared year-to-year variation exceeds a noise null that preserves each pixel's own variability; reproducibility should be reported with its definition and signal-to-noise.
 
-*Preprint: coming after camera-ready.*
 
 ---
 
@@ -73,4 +71,4 @@ Finalist (top 15 teams); two-member team.
 - Phase 1: from-scratch binary U-Net (BCE + Dice). Phase 2: 4-class U-Net with an ImageNet-pretrained ResNet34 encoder and scSE attention (PyTorch), class-weighted CE + Focal + Dice loss.
 - Leaderboard MCC 0.64 (binary) and 0.78 (4-class); the debris class reduced glacier over-prediction; lake failure traced to extreme class imbalance (~0.05% of pixels).
 
-*Code: coming soon.*
+[Code & trained model](https://github.com/Meghhh/GlacierHack25)
